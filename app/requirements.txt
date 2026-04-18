@@ -1,0 +1,7 @@
+google-generativeai>=0.7.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+joblib>=1.4.0
+selenium>=4.18.0
+webdriver-manager>=4.0.0

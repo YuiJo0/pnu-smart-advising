@@ -1,0 +1,85 @@
+{
+  "model_name": "Random Forest",
+  "features": [
+    "available_seats",
+    "enrolled_ratio",
+    "delta_enrolled_last_hour",
+    "hour_of_day",
+    "day_of_week"
+  ],
+  "x_hours": 6,
+  "dataset": {
+    "n_train": 3983,
+    "n_test": 996,
+    "n_total": 4979
+  },
+  "test_metrics": {
+    "accuracy": 0.8645,
+    "precision": 0.551,
+    "recall": 0.8438,
+    "f1_score": 0.6667,
+    "roc_auc": 0.9397
+  },
+  "cross_validation": {
+    "strategy": "StratifiedKFold(5)",
+    "scoring": "roc_auc",
+    "mean": 0.937,
+    "std": 0.0083,
+    "scores": [
+      0.9401,
+      0.9471,
+      0.9219,
+      0.9369,
+      0.9388
+    ]
+  },
+  "confusion_matrix": [
+    [
+      726,
+      110
+    ],
+    [
+      25,
+      135
+    ]
+  ],
+  "classification_report": {
+    "Not Full": {
+      "precision": 0.966711051930759,
+      "recall": 0.868421052631579,
+      "f1-score": 0.9149338374291115,
+      "support": 836.0
+    },
+    "Full": {
+      "precision": 0.5510204081632653,
+      "recall": 0.84375,
+      "f1-score": 0.6666666666666666,
+      "support": 160.0
+    },
+    "accuracy": 0.8644578313253012,
+    "macro avg": {
+      "precision": 0.7588657300470121,
+      "recall": 0.8560855263157895,
+      "f1-score": 0.7908002520478891,
+      "support": 996.0
+    },
+    "weighted avg": {
+      "precision": 0.8999334384741334,
+      "recall": 0.8644578313253012,
+      "f1-score": 0.8750515610014095,
+      "support": 996.0
+    }
+  },
+  "all_models": {
+    "logistic_regression": {
+      "accuracy": 0.8444,
+      "f1": 0.6485,
+      "roc_auc": 0.9396
+    },
+    "random_forest": {
+      "accuracy": 0.8645,
+      "f1": 0.6667,
+      "roc_auc": 0.9397
+    }
+  }
+}

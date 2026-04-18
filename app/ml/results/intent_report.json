@@ -1,0 +1,139 @@
+{
+  "model_name": "IntentClassifier (TF-IDF + LR)",
+  "labels": [
+    "CONFLICTS",
+    "FULL_SECTIONS",
+    "BACK_TO_BACK",
+    "EXCESSIVE_BREAKS",
+    "TRANSFER_STUDENT",
+    "ADVISOR_ASSIGN",
+    "GENERAL"
+  ],
+  "n_samples": 111,
+  "accuracy": 0.7391,
+  "f1_macro": 0.7486,
+  "cv_f1": 0.7646,
+  "cv_std": 0.0943,
+  "confusion_matrix": [
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2
+    ]
+  ],
+  "classification_report": {
+    "CONFLICTS": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 4.0
+    },
+    "FULL_SECTIONS": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 4.0
+    },
+    "BACK_TO_BACK": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "EXCESSIVE_BREAKS": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "TRANSFER_STUDENT": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "ADVISOR_ASSIGN": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "GENERAL": {
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "accuracy": 0.7391304347826086,
+    "macro avg": {
+      "precision": 0.7833333333333333,
+      "recall": 0.7380952380952381,
+      "f1-score": 0.748639455782313,
+      "support": 23.0
+    },
+    "weighted avg": {
+      "precision": 0.7913043478260869,
+      "recall": 0.7391304347826086,
+      "f1-score": 0.753416149068323,
+      "support": 23.0
+    }
+  }
+}

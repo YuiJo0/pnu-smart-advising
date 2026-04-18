@@ -1,0 +1,7 @@
+{
+  "name": "Smart Academic Advising System - PNU",
+  "description": "An AI-powered academic advising platform for Princess Nourah University students, automating schedule optimization, conflict resolution, and advisor assignment using the Gemini API.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "subject_code": "ZKA",
+    "course_code": "ZKA 461",
+    "course_title": "أنظمة قائمة على العملاء",
+    "section_number": "71U",
+    "crn": "14128",
+    "instructor_name": "جود صقر عزيز العنزي / ايمان عطالله حصاني الجبرتي",
+    "days": [
+      "WED",
+      "MON"
+    ],
+    "start_time": "13:00",
+    "end_time": "13:50",
+    "building": "",
+    "room": "",
+    "seats_capacity": 25,
+    "seats_taken": 22,
+    "seats_available": 3,
+    "status": "OPEN",
+    "credit_hours": 3,
+    "meetings": [
+      {
+        "days": [
+          "WED"
+        ],
+        "startTime": "13:00",
+        "endTime": "13:50"
+      },
+      {
+        "days": [
+          "WED"
+        ],
+        "startTime": "14:00",
+        "endTime": "14:50"
+      },
+      {
+        "days": [
+          "MON"
+        ],
+        "startTime": "13:00",
+        "endTime": "14:40"
+      }
+    ]
+  },
+  {
+    "subject_code": "ZKA",
+    "course_code": "ZKA 461",
+    "course_title": "أنظمة قائمة على العملاء",
+    "section_number": "72U",
+    "crn": "14741",
+    "instructor_name": "ايمان عطالله حصاني الجبرتي / جود صقر عزيز العنزي",
+    "days": [
+      "WED",
+      "MON"
+    ],
+    "start_time": "15:00",
+    "end_time": "15:50",
+    "building": "",
+    "room": "",
+    "seats_capacity": 25,
+    "seats_taken": 19,
+    "seats_available": 6,
+    "status": "OPEN",
+    "credit_hours": 3,
+    "meetings": [
+      {
+        "days": [
+          "WED"
+        ],
+        "startTime": "15:00",
+        "endTime": "15:50"
+      },
+      {
+        "days": [
+          "WED"
+        ],
+        "startTime": "16:00",
+        "endTime": "16:50"
+      },
+      {
+        "days": [
+          "MON"
+        ],
+        "startTime": "15:00",
+        "endTime": "16:40"
+      }
+    ]
+  },
+  {
+    "subject_code": "ZKA",
+    "course_code": "ZKA 470",
+    "course_title": "الذكاء الاصطناعي للأمن السيبراني",
+    "section_number": "71U",
+    "crn": "18246",
+    "instructor_name": "حميدة نزال سالم العنزي",
+    "days": [
+      "WED",
+      "MON"
+    ],
+    "start_time": "15:00",
+    "end_time": "15:50",
+    "building": "",
+    "room": "",
+    "seats_capacity": 25,
+    "seats_taken": 23,
+    "seats_available": 2,
+    "status": "OPEN",
+    "credit_hours": 3,
+    "meetings": [
+      {
+        "days": [
+          "WED"
+        ],
+        "startTime": "15:00",
+        "endTime": "15:50"
+      },
+      {
+        "days": [
+          "WED"
+        ],
+        "startTime": "16:00",
+        "endTime": "16:50"
+      },
+      {
+        "days": [
+          "MON"
+        ],
+        "startTime": "15:00",
+        "endTime": "16:40"
+      }
+    ]
+  },
+  {
+    "subject_code": "ZKA",
+    "course_code": "ZKA 470",
+    "course_title": "الذكاء الاصطناعي للأمن السيبراني",
+    "section_number": "72U",
+    "crn": "18271",
+    "instructor_name": "حميدة نزال سالم العنزي",
+    "days": [
+      "WED",
+      "MON"
+    ],
+    "start_time": "13:00",
+    "end_time": "13:50",
+    "building": "",
+    "room": "",
+    "seats_capacity": 25,
+    "seats_taken": 17,
+    "seats_available": 8,
+    "status": "OPEN",
+    "credit_hours": 3,
+    "meetings": [
+      {
+        "days": [
+          "WED"
+        ],
+        "startTime": "13:00",
+        "endTime": "13:50"
+      },
+      {
+        "days": [
+          "WED"
+        ],
+        "startTime": "14:00",
+        "endTime": "14:50"
+      },
+      {
+        "days": [
+          "MON"
+        ],
+        "startTime": "13:00",
+        "endTime": "14:40"
+      }
+    ]
+  },
+  {
+    "subject_code": "AAL",
+    "course_code": "aal 351",
+    "course_title": "التفاعل بين الإنسان والحاسب",
+    "section_number": "61U",
+    "crn": "21895",
+    "instructor_name": "رهف حامد دخيل الله العلياني",
+    "days": [
+      "THU",
+      "WED"
+    ],
+    "start_time": "08:00",
+    "end_time": "09:40",
+    "building": "",
+    "room": "",
+    "seats_capacity": 25,
+    "seats_taken": 18,
+    "seats_available": 7,
+    "status": "OPEN",
+    "credit_hours": 3,
+    "meetings": [
+      {
+        "days": [
+          "THU"
+        ],
+        "startTime": "08:00",
+        "endTime": "09:40"
+      },
+      {
+        "days": [
+          "THU"
+        ],
+        "startTime": "11:00",
+        "endTime": "11:50"
+      },
+      {
+        "days": [
+          "WED"
+        ],
+        "startTime": "13:00",
+        "endTime": "13:50"
+      }
+    ]
+  }
+]
